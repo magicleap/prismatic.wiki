@@ -1,0 +1,1 @@
+As of December 31, 2024, Magic Leap 1 and its services are no longer supported.  Please see [Customer Care](https://www.magicleap.care/hc/en-us/articles/18878883445645-Magic-Leap-1-End-of-Life) for more information.
